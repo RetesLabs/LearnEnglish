@@ -880,3 +880,37 @@ body {
   font-weight: 600;
   color: var(--accent-dark);
 }
+
+/* Pronouns: tabla de referencia */
+.pronouns-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.pronouns-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.pronouns-table th,
+.pronouns-table td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+}
+
+.pronouns-table thead th {
+  background: var(--bg);
+  color: var(--accent-dark);
+  white-space: nowrap;
+}
+
+.pronouns-table tbody th {
+  background: var(--bg);
+  font-weight: 800;
+}
+
+.pronouns-table td.is-empty {
+  color: var(--text-muted);
+}

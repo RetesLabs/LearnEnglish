@@ -13,6 +13,9 @@ import { presentPastSimpleModule } from './presentPastSimple';
 import { phrasesModule } from './phrases';
 import { unaDeudaModule } from './unaDeuda';
 import { businessMeetingPhrasesModule } from './businessMeetingPhrases';
+import { businessAdjectivesModule } from './businessAdjectives';
+import { pronounsModule } from './pronouns';
+import { reflexivePronounsModule } from './reflexivePronouns';
 
 export const MODULES = [
   adjectivesModule,
@@ -25,4 +28,7 @@ export const MODULES = [
   phrasesModule,
   unaDeudaModule,
   businessMeetingPhrasesModule,
+  businessAdjectivesModule,
+  pronounsModule,
+  reflexivePronounsModule,
 ];
